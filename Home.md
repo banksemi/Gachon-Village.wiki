@@ -8,6 +8,9 @@
 <hr>
 
 <h1><b> MAIN GOAL </b></h1>
+
+<img width="900" src="https://user-images.githubusercontent.com/44494200/47606582-323e9080-da50-11e8-9b36-c27d70a98b2c.png"></img>
+
 <hr>
 <h1><b> MEMBER INFO </b></h1>
 
