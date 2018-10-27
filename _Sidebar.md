@@ -14,6 +14,6 @@
 <h1>Technology</h1>
 <ul>
 <li><a href="./Web-Page-Parsing">Web Page Parsing</a></li>
-<li>Socket</li>
+<li><a href="./Socket">Socket</a></li>
 <li>File Transfer</li>
 </ul>
