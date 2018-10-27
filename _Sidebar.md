@@ -1,4 +1,4 @@
-<h1><a href="../Home">Home</a></h1>
+<h1><a href="./Home">Home</a></h1>
 <ul>
 <li>Member Info</li>
 <li>Main Goal</li>
