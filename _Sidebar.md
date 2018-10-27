@@ -13,7 +13,7 @@
 </ul>
 <h1>Technology</h1>
 <ul>
-<li>Web Page Parsing</li>
+<li><a href="./Web-Page-Parsing">Web Page Parsing</a></li>
 <li>Socket</li>
 <li>File Transfer</li>
 </ul>
