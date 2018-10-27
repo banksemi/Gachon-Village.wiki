@@ -14,3 +14,5 @@ But results are different. ToString() insert tab and newline for readability.
 <pre>JObject json = JObject.Parse("{message: 123}");</pre>
 
 <h1>Socket Encryption</h1>
+
+Use RSA, AES
