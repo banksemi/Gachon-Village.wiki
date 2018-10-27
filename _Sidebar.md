@@ -17,3 +17,10 @@
 <li><a href="./Socket">Socket</a></li>
 <li>File Transfer</li>
 </ul>
+<h1>How to use</h1>
+<h4>Gachon Library</h4>
+<ul>
+<li>GachonUser</li>
+<li>GachonClass</li>
+<li>Site (Class)</li>
+</ul>
