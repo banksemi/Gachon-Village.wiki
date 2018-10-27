@@ -1,5 +1,6 @@
 <h1>Protocol</h1>
-Specification: JSON ([Library Newtonsoft.Json](/JamesNK/Newtonsoft.Json))
+
+Specification: JSON [Library Newtonsoft.Json](/JamesNK/Newtonsoft.Json)
 
 <h3>String -> JObject</h3>
 <pre>String Message = JsonConvert.SerializeObject(jObject);</pre>
