@@ -11,7 +11,7 @@
 <li>Study Group</li>
 <li>Sharing File</li>
 </ul>
-<h1>Required Technology</h1>
+<h1>Technology</h1>
 <ul>
 <li>Web Page Parsing</li>
 <li>Socket</li>
