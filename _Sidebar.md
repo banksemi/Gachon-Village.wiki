@@ -4,7 +4,7 @@
 <li>Main Goal</li>
 <li>Timeline</li>
 </ul>
-<h1>Content (Key Feature)</h1>
+<h1>Content</h1>
 <ul>
 <li>Gachon Account Login</li>
 <li>Keyword Alarm</li>
