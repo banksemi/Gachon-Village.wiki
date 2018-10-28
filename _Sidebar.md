@@ -4,12 +4,12 @@
 <li><a href="./Home#-main-goal-">Main Goal</a></li>
 <li><a href="./Home#-timeline-">Timeline</a></li>
 </ul>
-<h1>Content</h1>
+<h1><a href="./Content">Content</a></h1>
 <ul>
 <li>Gachon Account Login</li>
-<li>Keyword Alarm</li>
-<li>Study Group</li>
-<li>Sharing File</li>
+<li><a href="./Content#-keyword-alarm-">Keyword Alarm</a></li>
+<li><a href="./Content#-study-group-">Study Group</a></li>
+<li><a href="./Content#-sharing-file-">Sharing File</a></li>
 </ul>
 <h1>Technology</h1>
 <ul>
