@@ -7,7 +7,7 @@
 <h1><a href="./Content">Content</a></h1>
 <ul>
 <li>Gachon Account Login</li>
-<li><a href="./Content#-keyword-alarm-">Keyword Alarm</a></li>
+<li><a href="./Content#-message-bot-">Message Box</a></li>
 <li><a href="./Content#-study-group-">Study Group</a></li>
 <li><a href="./Content#-sharing-file-">Sharing File</a></li>
 </ul>
