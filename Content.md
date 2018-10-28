@@ -1,0 +1,17 @@
+
+<h1>📬 Message Box   </h1>
+
+<img witdh= 900 src= https://user-images.githubusercontent.com/44494200/47614027-5647b380-dadc-11e8-9fe7-3a7e7dbf3ab8.png>
+</img>
+
+
+# ✉ Key-word Notify
+<h3> - Set your own key word! </h3>
+
+<img witdh= 900 src= https://user-images.githubusercontent.com/44494200/47614075-0ae1d500-dadd-11e8-938e-191a818d8314.png>
+</img>
+
+<h3> You will get a notice on your phone </h3>
+<hr>
+
+# ✉ Imminent Assignment Notify
