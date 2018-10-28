@@ -25,3 +25,5 @@ If you want to know about game design, See [Issue #13](../issues/13)
 
 <hr>
 <h1>TIMELINE</h1>
+
+[Detailed Plan (Milestones)](../milestones)
