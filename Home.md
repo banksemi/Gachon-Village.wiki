@@ -8,6 +8,8 @@ Gachon Village is another world as game.<br><br>
 
 <h3>Finally, it was made to access fun, useful, and familiar by using game instead of static website.</h3>
 
+If you want to know about game design, See [Issue #13](../issues/13)
+
 <img width="900" src="https://user-images.githubusercontent.com/44494200/47605761-a6c00200-da45-11e8-9b58-506720c7e2ec.jpg"></img>
 
 <hr>
