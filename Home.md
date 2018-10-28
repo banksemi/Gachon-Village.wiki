@@ -1,5 +1,12 @@
-<hr>
-<h1>TITLE</h1>
+<h1>What is a Gachon Village?</h1>
+Gachon Village is another world as game.<br><br>
+
+* Students can enjoy **free communication** by accessing this place. 
+* And You can also get **a lot of information** for university life.
+* It provide useful information **by individual**.
+* You can also **submit assignments** using our game project in real time!
+
+<h3>Finally, it was made to access fun, useful, and familiar by using game instead of static website.</h3>
 
 <img width="900" src="https://user-images.githubusercontent.com/44494200/47605761-a6c00200-da45-11e8-9b58-506720c7e2ec.jpg"></img>
 
@@ -16,4 +23,3 @@
 
 <hr>
 <h1>TIMELINE</h1>
-<hr>
