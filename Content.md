@@ -12,6 +12,7 @@
 </img>
 
 <h3> You will get a notice on your phone </h3>
+<h3> Gavi will post it for you! </h3>
 <hr>
 
 # ✉ Imminent Assignment Notify
