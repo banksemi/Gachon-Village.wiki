@@ -21,10 +21,11 @@
 <img witdh= 900 src=  https://user-images.githubusercontent.com/44494200/47614630-374e1f00-dae6-11e8-8d92-1ad29bc41c13.png></img>
 
 <h3> If you forgot to submit your assignment, Message box announce to you </h3>
+<h3> It contains '<i>Project name, Time, Submission status</i>' </h3>
 <hr>
 
 <h1> File Sharing   </h1>
 <img width = 900, src = https://user-images.githubusercontent.com/44195740/47616326-b4858e00-dafe-11e8-92b9-5192f923f57c.png></img>
 <h3> You can exchange your File on your PC (Mobile can read only) </h3>
-<h3> You can learn from your friends' file(<i>report, homework</i>)
+<h3> You can learn from your friends' file(<i>report, homework</i>) </h3>
 <hr>
