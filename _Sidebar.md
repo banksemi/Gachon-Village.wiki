@@ -9,6 +9,7 @@
 <li><a href="./Content#-message-bot-">Message Box</a></li>
 <li><a href="./Content#-study-group-">Study Group</a></li>
 <li><a href="./Content#-sharing-file-">Sharing File</a></li>
+<li><a href="./Content#-mobile-app-">Mobile App</a></li>
 </ul>
 <h1>Technology</h1>
 <ul>
