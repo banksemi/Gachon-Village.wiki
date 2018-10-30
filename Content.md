@@ -24,6 +24,13 @@
 <h3> It contains '<i>Project name, Time, Submission status</i>' </h3>
 <hr>
 
+
+<h1> Study Group  </h1>
+<h1>　　　<img width = 800, src = https://user-images.githubusercontent.com/44494200/47715519-5f26b980-dc83-11e8-9ccb-7f23a8921c29.png></img> </h1>
+<h3> If you want to create a group, put a sign on the ground </h3>
+<h3> In circle, You can talk only between team members! </h3>
+
+<hr>
 <h1> File Sharing   </h1>
 <img width = 900, src = https://user-images.githubusercontent.com/44195740/47616326-b4858e00-dafe-11e8-92b9-5192f923f57c.png></img>
 <h3> You can exchange your File on your PC (Mobile can read only) </h3>
