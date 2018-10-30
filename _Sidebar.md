@@ -11,7 +11,7 @@
 <li><a href="./Content#-sharing-file-">Sharing File</a></li>
 <li><a href="./Content#-mobile-app-">Mobile App</a></li>
 </ul>
-<h1><a href="./Technology">Technology</a></h1>
+<h1>Technology</h1>
 <ul>
 <li><a href="./Web-Page-Parsing">Web Page Parsing</a></li>
 <li><a href="./Socket">Socket</a></li>
