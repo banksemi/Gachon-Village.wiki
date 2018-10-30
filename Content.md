@@ -25,7 +25,7 @@
 <hr>
 
 
-<h1> Study Group  </h1>
+<h1>Study Group</h1>
 <h1>　　　<img width = 800, src = https://user-images.githubusercontent.com/44494200/47715519-5f26b980-dc83-11e8-9ccb-7f23a8921c29.png></img> </h1>
 <h3> If you want to create a group, put a sign on the ground </h3>
 <h3> In circle, You can talk only between team members! </h3>
