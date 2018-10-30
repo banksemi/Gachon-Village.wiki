@@ -29,6 +29,7 @@
 <h1>　　　<img width = 800, src = https://user-images.githubusercontent.com/44494200/47715519-5f26b980-dc83-11e8-9ccb-7f23a8921c29.png></img> </h1>
 <h3> If you want to create a group, put a sign on the ground </h3>
 <h3> In circle, You can talk only between team members! </h3>
+<h3> You can choose the study activity time </h3>
 
 <hr>
 <h1> File Sharing   </h1>
@@ -36,3 +37,6 @@
 <h3> You can exchange your File on your PC (Mobile can read only) </h3>
 <h3> You can learn from your friends' file(<i>report, homework</i>) </h3>
 <hr>
+
+<h1> Mobile Application   </h1>
+<img width = 900, src =https://user-images.githubusercontent.com/44494200/47718815-bda46580-dc8c-11e8-9a18-1925ce7a5210.png></img>
