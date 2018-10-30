@@ -15,7 +15,7 @@
 <ul>
 <li><a href="./Web-Page-Parsing">Web Page Parsing</a></li>
 <li><a href="./Socket">Socket</a></li>
-<li><a href="./File Transmission">File Transfer</a></li>
+<li><a href="./File Transmission">File Transmission</a></li>
 </ul>
 <h1>How to use</h1>
 <h4>Gachon Library</h4>
