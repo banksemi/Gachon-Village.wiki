@@ -36,3 +36,14 @@ If you want to know about game design, See [Issue #13](../issues/13)
 <img width="700" src= https://user-images.githubusercontent.com/44494200/47776694-56db8680-dd36-11e8-908e-5a4365814d33.png></img>
 
 [Detailed Plan (Milestones)](../milestones)
+
+
+## Client
+- Mostly send requests to the server and only display received data. 
+- Client don't execute important algorithms.
+
+## Server
+- Receive information and perform key algorithms
+- such as web site linking, study matching
+
+For more information, please refer to the **Technology** wiki!
