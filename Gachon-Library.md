@@ -70,3 +70,11 @@ If you set a few variables, they automatically create and operate threads within
 GachonClass.AutoCrawlingDelay = 10; // 10 seconds
 GachonClass.StartAutoCrawling = true;
 </pre>
+
+### Get All Course List
+<pre>
+foreach (GachonClass gc in GachonObjects.AllClass.Values)
+{
+    Console.WriteLine(gc.ToString());
+}
+</pre>
