@@ -22,6 +22,12 @@ If you want to know about game design, See [Issue #13](../issues/13)
 <h1>MEMBER INFO</h1>
 
 <img width="900" src="https://user-images.githubusercontent.com/44494200/47606280-b7c04180-da4c-11e8-8300-847c67b3fb9b.png"></img>
+## Member Role
+<h4> 🐼 Lee Seunghwa　　:  Making Library, Unity System (Wiki) </h4>
+<h4>🐶 Choi Hyungkyu　:  Unity GUI, Database (Final Presentation, Wiki) </h4>
+<h4>🐰 Choi Eunah　　　: Mobile-app, Server (PPT Making, Wiki)</h4>
+<h4>🐱 Jeon juyoung　　:Database, Mobile-app (1st Presentation, Wiki)</h4>
+[ The above is the <b>leader</b> of each field, We will implement it all together ]
 
 <hr>
 <h1>TIMELINE</h1>
