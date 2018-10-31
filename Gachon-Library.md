@@ -36,3 +36,27 @@ Even if session expires, It automatically creates a new login session and visits
 HtmlDocument dom =  user.VisitPage("http://cafe.gachon.ac.kr/main/myhome.jsp?Forum_seq=140663");
 Console.WriteLine(dom.Text);
 </pre>
+
+## GachonClass Class (Course)
+### New Course
+In most cases, when GachonUser is created, it created together.
+
+Course cannot be registered in duplicate for any reason. (Duplicate Exception)
+
+So, If you want using same course object, Use <code>GachonObjects.AllClass["key"]</code>
+<pre>
+// Create Class (Year: 2018, Course_ID: 09970, SECTION: 002)
+GachonClass gc = new GachonClass("Computer Network & programming","201809970002");
+</pre>
+
+### Connect Other Site(EClass, Cyber Campus, Cafe)
+For example, if you connect a Gachon Cafe to a network lecture, you can write:
+<pre>
+GachonCafe gachonCafe = new GachonCafe("135687");
+GachonObjects.AllClass["201809970002"].CombineSite(gachonCafe);
+</pre>
+
+### Manually Reading New Post of site
+If you need to update the site immediately, you can use the following function:
+<pre>
+</pre>
