@@ -14,7 +14,7 @@ If a course has already been created, no New Lecture Object will be created.
 **You have to execute Logout() or Dispose() to delete the object.**
 
 ### Get Personal Information
-이 기능은 처음에만 웹페이지에서 정보를 읽어오고, 그 다음부터는 캐시된 데이터를 제공합니다.
+This function reads information from web pages only the first time, and then provides cached data.
 <pre>
 Console.WriteLine("ID : " + user.ID);
 Console.WriteLine("Name : " + user.Name);
