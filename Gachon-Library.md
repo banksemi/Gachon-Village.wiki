@@ -57,6 +57,16 @@ GachonObjects.AllClass["201809970002"].CombineSite(gachonCafe);
 </pre>
 
 ### Manually Reading New Post of site
-If you need to update the site immediately, you can use the following function:
+If you need to update the site immediately, you can use the following function.
+
+At this point, select one of the students taking the course randomly and use that session to view the most recent posts.
 <pre>
+GachonObjects.AllClass["201809970002"].CheckNewPost();
+</pre>
+
+### Automatically Read New Post of site
+If you set a few variables, they automatically create and operate threads within a program.
+<pre>
+GachonClass.AutoCrawlingDelay = 10; // 10 seconds
+GachonClass.StartAutoCrawling = true;
 </pre>
