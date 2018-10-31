@@ -18,7 +18,7 @@
 <li><a href="./File Transmission">File Transmission</a></li>
 </ul>
 <h1>How to use</h1>
-<h4>Gachon Library</h4>
+<h4><a href="./Gachon-Library">Gachon Library</a></h4>
 <ul>
 <li>GachonUser</li>
 <li>GachonClass</li>
