@@ -1,15 +1,15 @@
 <h1><a href="./Home">Home</a></h1>
 <ul>
-<li><a href="./Home#-main-goal-">Main Goal</a></li>
-<li><a href="./Home#-member-info-">Member Info</a></li>
-<li><a href="./Home#-timeline-">Timeline</a></li>
+<li><a href="./Home#main-goal">Main Goal</a></li>
+<li><a href="./Home#member-info">Member Info</a></li>
+<li><a href="./Home#timeline">Timeline</a></li>
 </ul>
 <h1><a href="./Content">Content</a></h1>
 <ul>
-<li><a href="./Content#-message-bot-">Message Box</a></li>
-<li><a href="./Content#-study-group-">Study Group</a></li>
-<li><a href="./Content#-sharing-file-">Sharing File</a></li>
-<li><a href="./Content#-mobile-app-">Mobile App</a></li>
+<li><a href="./Content#-message-box---">Message Box</a></li>
+<li><a href="./Content#study-group">Study Group</a></li>
+<li><a href="./Content#-file-sharing---">File Sharing</a></li>
+<li><a href="./Content#-mobile-application---">Mobile Application</a></li>
 </ul>
 <h1>Technology</h1>
 <ul>
