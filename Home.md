@@ -27,4 +27,5 @@ If you want to know about game design, See [Issue #13](../issues/13)
 <h1>TIMELINE</h1>
 <img width="660" src="https://user-images.githubusercontent.com/44494200/47733963-bb520380-dcac-11e8-866b-2068cccb3eaa.png">
 <img width="730" src= https://user-images.githubusercontent.com/44494200/47733968-bdb45d80-dcac-11e8-95dd-5a0c10211e8e.png></img>
+
 [Detailed Plan (Milestones)](../milestones)
