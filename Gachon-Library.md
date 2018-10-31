@@ -1,8 +1,9 @@
 # Introduction
-The Gachon Library provides easy access to the information of Gachon WebSite.
+The Gachon Library provides **easy access to the information** of Gachon WebSite.
 
-This library allows developers to easily implement project in relation to Gachon university.
+This library allows developers **to easily implement project in relation to Gachon** university.
 
+Most functions/variables are described in code, and wiki shows **some simple examples**.
 ***
 ## GachonUser Class
 ### New User Object (using login)
