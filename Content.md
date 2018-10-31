@@ -40,3 +40,5 @@
 
 <h1> Mobile Application   </h1>
 <img width = 900, src =https://user-images.githubusercontent.com/44494200/47733953-b55c2280-dcac-11e8-8b58-49a0323a0f98.png></img>
+<h3> You can also use <b>Gavi</b> on your phone!! </h3> 
+<h3> Bottom Bar(<i>Home button, Alarm button, Communicate button, Setting button</i>) </h3>
