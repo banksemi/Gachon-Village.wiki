@@ -20,9 +20,9 @@
 <h1>How to use</h1>
 <h4><a href="./Gachon-Library">Gachon Library</a></h4>
 <ul>
-<li>GachonUser</li>
-<li>GachonClass</li>
-<li>Site (Class)</li>
+<li><a href="./Gachon-Library#gachonuser-class">GachonUser</a></li>
+<li><a href="./Gachon-Library#gachonclass-class-course>GachonClass</a></li>
+
 </ul>
 
 
