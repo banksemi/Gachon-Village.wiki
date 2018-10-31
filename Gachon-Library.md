@@ -12,7 +12,7 @@ When a new object is created, a new Lecture Object (included Eclass Site, and Cy
 
 If a course has already been created, no New Lecture Object will be created.
 
-**You have to execute Logout() or Dispose() to delete the object.**
+**You have to execute <code> Logout() </code> or <code> Dispose() </code> to delete the object.**
 
 ### Get Personal Information
 This function reads information from web pages only the first time, and then provides cached data.
