@@ -4,8 +4,6 @@ The Gachon Library provides easy access to the information of Gachon WebSite.
 This library allows developers to easily implement project in relation to Gachon university.
 
 ***
-
-# Provided Function
 ## GachonUser Class
 ### New User Object (using login)
 <pre>GachonUser user = new GachonUser("id","password");</pre>
