@@ -37,6 +37,8 @@ HtmlDocument dom =  user.VisitPage("http://cafe.gachon.ac.kr/main/myhome.jsp?For
 Console.WriteLine(dom.Text);
 </pre>
 
+***
+
 ## GachonClass Class (Course)
 ### New Course
 In most cases, when GachonUser is created, it created together.
