@@ -7,16 +7,19 @@ Most functions/variables are described in code, and wiki shows **some simple exa
 ***
 ## GachonUser Class
 ### New User Object (using login)
-<pre>GachonUser user = new GachonUser("id","password");</pre>
+<pre>GachonUser user = GachonUser.GetObject("id","password");</pre>
 When a new object is created, a new Lecture Object (included Eclass Site, and Cyber Campus) is created.
-
+이미 로그인한적이 있는 아이디인 경우, 이미 만들어진 객체를 반환합니다. 패스워드가 틀리면 null이 반환됩니다.
 If a course has already been created, no New Lecture Object will be created. 
+<승화> 이 부분에 수강중인 과목을 어떤식으로 확인하고 추가하는지 설명 쓰기
 
 **You have to execute <code> Logout() </code> or <code> Dispose() </code> to delete the object.**
 
+추가로 가천 라이브러리의 시작은 GachonUser.GetObject이며, 이 함수가 처음 불렸을때는 가천 초기화 함수가 불립니다.
+을 실행합니다. 이 함수에서는 (Database)Course 테이블을 참조하여 GachonClass, GachonSite 객체를 생성해둡니다.
+
 ### Get Personal Information
-유저가 처음 로그인을 했을 경우, 웹 페이지로부터 정보를 읽어온 후 데이터베이스에 저장한다.
-이후로는 로그인을 할 때 이미 정보가 데이터베이스에 존재하므로 cached data를 제공한다.
+만약 Name,Email과 같이 필드가 비어있을경우 account 테이블에서 관련 정보를 불러옵니다. account 테이블에 정보가 없을경우 가천대 웹세이트를 통해 유저 정보를 새롭게 갱신하고 데이터베이스에 저장합니다.
 
 <pre>
 Console.WriteLine("ID : " + user.ID);
