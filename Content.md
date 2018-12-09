@@ -1,11 +1,12 @@
 <hr>
 <h1>🏠 Login System </h1>
 <img width = 1000 src = https://user-images.githubusercontent.com/44195740/49694729-d3357500-fbd2-11e8-9551-39662475fec5.gif></img>
-
 <h3>Enter to login ID/PWD (gachon-website)</h3>
-
 <hr>
 
+<h1>🏃🏻‍♂🏃🏻‍♀ Character Movement 🚶‍♂🚶‍♀</h1>
+<img width = 1000 src = https://user-images.githubusercontent.com/44195740/49694733-ea746280-fbd2-11e8-9ac8-aaabb02919ad.png></img>
+<hr>
 <h1>📬 Message Box   </h1>
 
 <img witdh= 900 src= https://user-images.githubusercontent.com/44494200/47614027-5647b380-dadc-11e8-9fe7-3a7e7dbf3ab8.png>
