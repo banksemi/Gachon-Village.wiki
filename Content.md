@@ -23,9 +23,7 @@
 <h3> Gavi will post it for you! </h3>
 <hr>
 
-# ✉ Imminent Assignment Notify
-
-
+# 📣 Imminent Assignment Notify
 <img witdh= 900 src=  https://user-images.githubusercontent.com/44494200/47614630-374e1f00-dae6-11e8-8d92-1ad29bc41c13.png></img>
 
 <h3> If you forgot to submit your assignment, Message box announce to you </h3>
@@ -33,20 +31,20 @@
 <hr>
 
 
-<h1>Study Group</h1>
-<h1>　　　<img width = 800, src = https://user-images.githubusercontent.com/44494200/47715519-5f26b980-dc83-11e8-9ccb-7f23a8921c29.png></img> </h1>
+<h1> 🏛 Study Group</h1>
+<img width = 1000, src = https://user-images.githubusercontent.com/44195740/49695680-ff0c2700-fbe1-11e8-993f-8ca34a8cd147.gif></img>
 <h3> If you want to create a group, put a sign on the ground </h3>
 <h3> In circle, You can talk only between team members! </h3>
 <h3> You can choose the study activity time </h3>
 
 <hr>
-<h1> File Sharing   </h1>
+<h1> 📂 File Sharing   </h1>
 <img width = 900, src = https://user-images.githubusercontent.com/44195740/47616326-b4858e00-dafe-11e8-92b9-5192f923f57c.png></img>
 <h3> You can exchange your File on your PC (Mobile can read only) </h3>
 <h3> You can learn from your friends' file(<i>report, homework</i>) </h3>
 <hr>
 
-<h1> Mobile Application   </h1>
+<h1> 📲 Mobile Application   </h1>
 <img width = 900, src =https://user-images.githubusercontent.com/44494200/47733953-b55c2280-dcac-11e8-8b58-49a0323a0f98.png></img>
 <h3> You can also use <strong><i>Gavi</i></strong> app on your phone!! </h3> 
 <h3> Bottom Bar(<i>Home <sub>button,</sub> Alarm <sub>button,</sub> StudyGroup <sub>button,</sub> Setting <sub>button</sub></i>) </h3>
