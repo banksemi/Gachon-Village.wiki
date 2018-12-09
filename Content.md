@@ -8,14 +8,14 @@
 <img width = 1000 src = https://user-images.githubusercontent.com/44195740/49695069-6e7d1900-fbd8-11e8-828b-0554fc171f89.png></img>
 <hr>
 <h1>📬 Message Box   </h1>
-
-<img witdh= 900 src= https://user-images.githubusercontent.com/44494200/47614027-5647b380-dadc-11e8-9fe7-3a7e7dbf3ab8.png>
-</img>
+<h3> - Send to your friend mail!</h3>
+<h3> - You can send file through attachment in mail!</h3>
+<img width=1000 src=https://user-images.githubusercontent.com/44195740/49695223-1b589580-fbdb-11e8-9bae-d7283a1eea1e.png></img>
 <hr>
 
 # ✉ Key-word Notify
 <h3> - Set your own key word! </h3>
-
+<img width= 1000 src= https://user-images.githubusercontent.com/44195740/49695222-1b589580-fbdb-11e8-8ce9-4e7abe2ebb6f.png></img>
 <img witdh= 900 src= https://user-images.githubusercontent.com/44494200/47614075-0ae1d500-dadd-11e8-938e-191a818d8314.png>
 </img>
 
