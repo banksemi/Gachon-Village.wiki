@@ -25,9 +25,10 @@
 
 # 📣 Imminent Assignment Notify
 <img witdh= 900 src=  https://user-images.githubusercontent.com/44494200/47614630-374e1f00-dae6-11e8-8d92-1ad29bc41c13.png></img>
-
 <h3> If you forgot to submit your assignment, Message box announce to you </h3>
 <h3> It contains '<i>Project name, Time, Submission status</i>' </h3>
+<br>
+<img width = 900 src = https://user-images.githubusercontent.com/44195740/49696150-d50a3300-fbe8-11e8-9519-d3b2d70fc6d5.gif></img>
 <hr>
 
 
