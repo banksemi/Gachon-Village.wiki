@@ -34,10 +34,10 @@
 <h1> 🏛 Study Group</h1>
 <img width = 1000, src = https://user-images.githubusercontent.com/44195740/49695680-ff0c2700-fbe1-11e8-993f-8ca34a8cd147.gif></img>
 
-<h4> - If you want to create a group, put a sign on the ground. In circle, You can talk only between team members!</h4>
-<h4> - If you want to join a group, press 'F' and press 'OK' And then, groupMaster allowed you, you are a member of group! </h4><br>
+<h4> - If you want to create a group, put a sign on the ground. In circle, You can talk only between team members!</h4><br>
 
-<img width = 1000 height = 350, src = https://user-images.githubusercontent.com/44195740/49695811-b05f8c80-fbe3-11e8-923f-09eae1bca6ba.png></img>
+<img width = 1000 height = 350, src = https://user-images.githubusercontent.com/44195740/49695935-8d35dc80-fbe5-11e8-8bfb-4904a93abcb4.png></img>
+<h4> - If you want to join a group, press 'F' and press 'OK' And then, groupMaster allowed you, you are a member of group! </h4><br>
 
 <hr>
 <h1> 📂 File Sharing   </h1>
