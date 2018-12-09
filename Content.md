@@ -8,7 +8,7 @@
 <img width = 1000 src = https://user-images.githubusercontent.com/44195740/49695069-6e7d1900-fbd8-11e8-828b-0554fc171f89.png></img>
 <hr>
 <h1>📬 Message Box   </h1>
-<h3> - Send to your friend mail!</h3>
+<h3> - Send a mail to your friend!</h3>
 <h3> - You can send file through attachment in mail!</h3>
 <img width=1000 src=https://user-images.githubusercontent.com/44195740/49695223-1b589580-fbdb-11e8-9bae-d7283a1eea1e.png></img>
 <hr>
