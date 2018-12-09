@@ -33,9 +33,11 @@
 
 <h1> 🏛 Study Group</h1>
 <img width = 1000, src = https://user-images.githubusercontent.com/44195740/49695680-ff0c2700-fbe1-11e8-993f-8ca34a8cd147.gif></img>
-<h3> If you want to create a group, put a sign on the ground </h3>
-<h3> In circle, You can talk only between team members! </h3>
-<h3> You can choose the study activity time </h3>
+
+<h4> - If you want to create a group, put a sign on the ground. In circle, You can talk only between team members!</h4>
+<h4> - If you want to join a group, press 'F' and press 'OK' And then, groupMaster allowed you, you are a member of group! </h4><br>
+
+<img width = 1000 height = 350, src = https://user-images.githubusercontent.com/44195740/49695811-b05f8c80-fbe3-11e8-923f-09eae1bca6ba.png></img>
 
 <hr>
 <h1> 📂 File Sharing   </h1>
