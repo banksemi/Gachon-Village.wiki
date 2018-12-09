@@ -41,9 +41,10 @@
 
 <hr>
 <h1> 📂 File Sharing   </h1>
-<img width = 900, src = https://user-images.githubusercontent.com/44195740/47616326-b4858e00-dafe-11e8-92b9-5192f923f57c.png></img>
-<h3> You can exchange your File on your PC (Mobile can read only) </h3>
-<h3> You can learn from your friends' file(<i>report, homework</i>) </h3>
+<img width = 900, src = https://user-images.githubusercontent.com/44195740/49696058-a2136f80-fbe7-11e8-9cc8-01ea7cb0e2b1.gif></img>
+<h3> - You can send a file through mail attachment.</h3>
+<h3> - You can learn from your friends' file(<i>report, homework</i>) </h3>
+<h3> - In study group, user can share the file or project!</h3>
 <hr>
 
 <h1> 📲 Mobile Application   </h1>
