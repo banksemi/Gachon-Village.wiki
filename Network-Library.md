@@ -52,10 +52,10 @@ Here you can see the metadata of the file and decide whether to grant it.
 ### Events for files
 
 The NetworkFile class implements the following events for the user:<br>
-- Start: Occurs when you start transferring files to the opponent.
-- Success: Occurs when the file was successfully sent.
-- Error: Occurs when there is an error sending the file.
-- End: Occurs when the file transfer socket is closed, whether successful or not.
+- **Start**: Occurs when you start transferring files to the opponent.
+- **Success**: Occurs when the file was successfully sent.
+- **Error**: Occurs when there is an error sending the file.
+- **End**: Occurs when the file transfer socket is closed, whether successful or not.
 
 Examples
 
