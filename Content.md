@@ -50,18 +50,29 @@
 
 <h1> 📲 Mobile Application   </h1>
 <h3> You can also use <strong><i>Gavi</i></strong> app on your phone!! </h3> 
-<h3> Bottom Bar(<i>Home <sub>button,</sub> Alarm <sub>button,</sub> StudyGroup <sub>button,</sub> Setting <sub>button</sub></i>) </h3>
+<h3> Bottom Bar(<i>Home <sub>button,</sub> Post Box<sub>button,</sub> Course info<sub>button,</sub> Setting <sub>button</sub></i>) </h3>
 
+
+<h2> Login & Home </h2>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715616-5c60b080-fc94-11e8-8bae-50d8035d7c09.png></img>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715634-64b8eb80-fc94-11e8-9db9-bdcd5cf202e6.png></img>
+<h4> 로그인 화면 입니다. 로그인을 하면 Home에 해당 학생의 정보를 보여줍니다. 
+로그인은 첫 로그인 후에는 자동로그인이 지원됩니다. </h4>
 
+<h2> Post Box</h2>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715666-82865080-fc94-11e8-886c-a67869e2f29a.png></img>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715681-8914c800-fc94-11e8-8a15-0a6705eb3707.png></img>
-
+<h4> 가천빌리지 속 우편함을 앱을 통해 확인할 수 있습니다. 우편이 오면 모바일 기기로 알람이 도착합니다. </h4>
 
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715692-8f0aa900-fc94-11e8-9d06-e88c58547022.png></img>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715702-95008a00-fc94-11e8-87be-45652187cb41.png></img>
+<h4> 또한 우편을 휴대폰으로 읽고 답장을 할 수 있습니다. 보내기를 누르면 상대방의 우편함으로 전송이 갑니다. </h4>
 
+<h2> Course info </h2>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715715-9df15b80-fc94-11e8-9ce1-b32e93660dc4.png></img>
+<h4> 해당 학생이 수강하는 강의 목록과 소속되어있는 스터디의 목록을 확인할 수 있습니다.</h4>
+
+<h2> Setting (keyword) </h2>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715719-a2b60f80-fc94-11e8-9930-6b44300d1d61.png></img>
 <img width = 300 height = 500, src =https://user-images.githubusercontent.com/44494200/49715724-a5b10000-fc94-11e8-9acd-f8456749b3c2.png></img>
+<h4> 희망하는 키워드를 휴대폰을 통해 추가를 할 수 있습니다. </h4>
