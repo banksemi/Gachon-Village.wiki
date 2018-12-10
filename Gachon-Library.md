@@ -9,18 +9,19 @@ Most functions/variables are described in code, and wiki shows **some simple exa
 ### New User Object (using login)
 <pre>GachonUser user = GachonUser.GetObject("id","password");</pre>
 When a new object is created, a new Lecture Object (included Eclass Site, and Cyber Campus) is created.
-이미 로그인한적이 있는 아이디인 경우, 이미 만들어진 객체를 반환합니다. 패스워드가 틀리면 null이 반환됩니다.
+if it has an ID that has already been logged in, returns an already created object. 
+If the password is incorrect, null is returned.
 If a course has already been created, no New Lecture Object will be created. 
 <승화> 이 부분에 수강중인 과목을 어떤식으로 확인하고 추가하는지 설명 쓰기
 
 **You have to execute <code> Logout() </code> or <code> Dispose() </code> to delete the object.**
 
-추가로 가천 라이브러리의 시작은 GachonUser.GetObject이며, 이 함수가 처음 불렸을때는 가천 초기화 함수가 불립니다.
-을 실행합니다. 이 함수에서는 (Database)Course 테이블을 참조하여 GachonClass, GachonSite 객체를 생성해둡니다.
+The beginning of the Gacheon Library is GachonUser.GetObject, When this function is first called, it called the Gachon Initialization function.
+In this function, (Database) Create GachonClass and GachonSite objects by referring to the Course table.
 
 ### Get Personal Information
-만약 Name,Email과 같이 필드가 비어있을경우 account 테이블에서 관련 정보를 불러옵니다. account 테이블에 정보가 없을경우 가천대 웹세이트를 통해 유저 정보를 새롭게 갱신하고 데이터베이스에 저장합니다.
-
+If the field is empty, such as Name and E-mail, call up the relevant information from the account table.
+If there is no information in the account table, update the user information and save it to the database the Gachon web site 
 <pre>
 Console.WriteLine("ID : " + user.ID);
 Console.WriteLine("Name : " + user.Name);
@@ -30,9 +31,9 @@ Console.WriteLine("Phone : " + user.Phone);
 </pre>
 
 ### Get Taking Course List
-가천대학교 홈페이지와 사이버캠퍼스 홈페이지 로그인을 성공했을 시, 데이터베이스에 해당 ID가 존재하는지 확인한다.
-존재하지 않을 시 웹페이지를 통해 해당 학생이 수강하는 과목의 정보를 읽어온다.
-따라서 다음을 통해서 유저가 수강하고 있는 과목을 알 수 있다.
+If you have successfully logged in to Gachon University's homepage and Cyber Campus's homepage, Verify that the ID exists in the database.
+If it does not exist, read information on the subject that the student is taking through the web page.
+Therefore, we can check the subjects they are taking through: 
 <pre>
 foreach (GachonClass gclass in user.Takes)
 {
@@ -50,12 +51,12 @@ Console.WriteLine(dom.Text);
 
 ***
 ## GachonClass Class (Course)
-서버는 처음에 초기화를 한다.
-- 데이터베이스에 저장된 강의를 불러온다.
-- 저장된 강의와 연결된 Eclass, Cyber campus, Gachon Cafe를 연결한다
-- 소프트웨어학과 학생들의 naver cafe사이트
+The server initializes at first.
+- Bring up classes stored in the database.
+- Connect the Eclass, Cyber Campus, and Gachon Cafe associated with the stored lecture.
+- Connecting the Naver Cafe Site of Software Studies Students
 
-그 외의 서버에 존재하지 않는 새로운 강의, 사이트가 있을 경우 다음과 같은 방법으로 작업을 수행한다.
+If there are other classes or sites on the server that do not exist, perform the tasks in the following ways:
 
 ### New Course
 In most cases, when GachonUser is created, it created together.
