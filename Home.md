@@ -4,7 +4,7 @@ Gachon Village is another world as game.<br><br>
 * Students can enjoy **free communication** by accessing this place. 
 * And You can also get **a lot of information** for university life.
 * It provide useful information **by individual**.
-* You can also **submit assignments** using our game project in real time!
+* You can also **file sharing** using our game project in real time!
 
 <h3>Finally, it was made to access fun, useful, and familiar by using game instead of static website.</h3>
 
