@@ -65,7 +65,9 @@ Course cannot be registered in duplicate for any reason. (Duplicate Exception)
 So, If you want using same course object, Use <code>GachonObjects.AllClass["key"]</code>
 <pre>
 // Create Class (Year: 2018, Course_ID: 09970, SECTION: 002)
-GachonClass gc = new GachonClass("Computer Network & programming","201809970002");
+// And Key exists to match specification(201809970002), and Not insert it in database.
+
+GachonClass gc = GachonClass.GetObject("Computer Network & programming", "201809970002", true, false);
 </pre>
 
 ### Connect Other Site(EClass, Cyber Campus, Cafe)
