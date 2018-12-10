@@ -6,14 +6,14 @@
 </ul>
 <h1><a href="./Content">Content</a></h1>
 <ul>
-<li><a href="./Content#-login-system---">Login System</a></li>
-<li><a href="./Content#-character-movement---">Character Movement</a></li>
+<li><a href="./Content#-login-system-">Login System</a></li>
+<li><a href="./Content#-character-movement-">Character Movement</a></li>
 <li><a href="./Content#-message-box---">Message Box</a></li>
-<li><a href="./Content#-key-word-notify---">Key-word Notify</a></li>
-<li><a href="./Content#-imminent-assignment-notify---">Imminent Assignment Notify</a></li>
-<li><a href="./Content#study-group">Study Group</a></li>
-<li><a href="./Content#-file-sharing---">File Sharing</a></li>
-<li><a href="./Content#-mobile-application---">Mobile Application</a></li>
+<li><a href="./Content#-key-word-notify">Key-word Notify</a></li>
+<li><a href="./Content#-imminent-assignment-notify">Imminent Assignment Notify</a></li>
+<li><a href="./Content#--study-group">Study Group</a></li>
+<li><a href="./Content#--file-sharing---">File Sharing</a></li>
+<li><a href="./Content#--mobile-application---">Mobile Application</a></li>
 </ul>
 <h1>Technology</h1>
 <ul>
