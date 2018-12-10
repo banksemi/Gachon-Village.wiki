@@ -30,8 +30,8 @@
 </ul>
 <h4><a href="./Network-Library">Network Library</a></h4>
 <ul>
-<li><a href="./Network-Library#gachonuser-class">Base Setting</a></li>
-<li><a href="./Network-Library#gachonclass-class-course">File Upload</a></li>
+<li><a href="./Network-Library#typical-packet-transport-server">Base Setting</a></li>
+<li><a href="./Network-Library#additional-settings-for-file-communication">File Transfer</a></li>
 </ul>
 
 
