@@ -6,7 +6,7 @@ The ESocket class is short for EasySocket!
 
 
 ***
-## Typical Packet Transport Server
+# Typical Packet Transport Server
 
 ### Start the server
 
@@ -22,16 +22,15 @@ The client enters the server's IP and port, and associates the function for each
 
 <pre></pre>
 
-## Additional settings for file communication
+***
+
+# Additional settings for file communication
 
 Basically, in order to transfer a file, the metadata must be sent to the opponent and the opponent must grant the request.
 
 **This library generates additional sockets for file transfers due to the following problems:**
 - You can not send or receive other packets while sending a file.
 - Since existing sockets communicate with strings, they must communicate with **Base64**, but there is considerable overhead.
-
-
-***
 
 ## File upload (client -> server)
 
