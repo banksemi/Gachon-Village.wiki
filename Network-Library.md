@@ -1,60 +1,63 @@
 # Introduction
+This library is a network library available in a simple way. This allows you to easily open a server that uses JSON packets and send and receive files.
 
-이 라이브러리는 간단한 방법으로 사용 가능한 네트워크 라이브러리입니다.
-이를 이용해서 쉽게 JSON 패킷을 사용하는 서버를 열고, 파일을 주고받을 수 있습니다.
 
-이곳에 존재하는 클래스 ESocket은 EasySocket의 줄임말입니다 !
+The ESocket class is short for EasySocket!
+
 
 ***
-## 일반적인 패킷 전송 서버
+## Typical Packet Transport Server
 
-### 서버 시작
-다음처럼 Server 클래스를 실행해주고, 각 이벤트에 대한 함수를 연결시켜야 합니다.
-<br>패킷 통신을 위한 포트는 원하는 포트로 설정할 수 있지만, 파일 전송을 위한 포트는 <code>8282</code>로 고정됩니다.
+### Start the server
+
+You need to run the Server class as follows and associate the function for each event.
+<br>
+The port for packet communication can be set to the desired port, but the port for file transfer is fixed to <code>8282</code>.
 
 <pre></pre>
 
-### 클라이언트 연결
+### Client Connections
 
-클라이언트는 서버의 IP와 포트를 입력하고, 각 이벤트에 대한 함수를 연결시켜줍니다.
+The client enters the server's IP and port, and associates the function for each event.
 
 <pre></pre>
 
-## 파일 통신을 위한 추가 세팅
+## Additional settings for file communication
 
-기본적으로 파일을 전송하기 위해서는 상대방에게 메타 데이터를 전송하고, 상대방이 그 요청을 허락해야합니다.
+Basically, in order to transfer a file, the metadata must be sent to the opponent and the opponent must grant the request.
 
-**이 라이브러리에서는 다음과 같은 문제때문에 파일 전송을 위한 소켓을 추가로 생성합니다.**
-- 파일을 보내는 중에는 다른 패킷을 주고받을 수 없음.
-- 기존 소켓은 문자열로 통신을하기때문에 **Base64**로 통신해야하지만, 여기에는 상당한 오버헤드가 존재한다.
+**This library generates additional sockets for file transfers due to the following problems:**
+- You can not send or receive other packets while sending a file.
+- Since existing sockets communicate with strings, they must communicate with **Base64**, but there is considerable overhead.
+
 
 ***
 
-## 파일 업로드 (클라이언트 -> 서버)
+## File upload (client -> server)
 
-### 클라이언트 요청
+### Client request
 
-클라이언트에서는 다음처럼 NClientFile 클래스를 생성하고 서버에 전송을 요청합니다.
+The client creates the NClientFile class as follows and asks the server to transfer it.
 
 <pre>
 </pre>
 
-### 서버 수락
+### Accept server
 
-다음처럼 파일 전송 요청에 대한 이벤트를 구현합니다.<br>
-여기서 파일의 메타데이터를 확인할 수 있으며, 허락 여부를 결정합니다.
+Implement an event for a file transfer request as follows:<br>
+Here you can see the metadata of the file and decide whether to grant it.
 
 <pre> </pre>
 
-### 파일에 대한 이벤트
+### Events for files
 
-NetworkFile 클래스는 사용자를 위해 다음 이벤트를 구현했습니다.<br>
-- 시작 : 상대방에게 파일 전송하기 시작할 때 발생합니다.
-- 성공 : 파일을 성공적 보냈을 때 발생합니다.
-- 에러 : 파일을 보내는데 오류가 있을때 발생합니다.
-- End : 성공여부와 관계없이, 파일 전송 소켓이 닫힐 때 발생합니다.
+The NetworkFile class implements the following events for the user:<br>
+- Start: Occurs when you start transferring files to the opponent.
+- Success: Occurs when the file was successfully sent.
+- Error: Occurs when there is an error sending the file.
+- End: Occurs when the file transfer socket is closed, whether successful or not.
 
-예시
+Examples
 
 <pre> </pre>
 
