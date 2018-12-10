@@ -8,11 +8,10 @@ Most functions/variables are described in code, and wiki shows **some simple exa
 ## GachonUser Class
 ### New User Object (using login)
 <pre>GachonUser user = GachonUser.GetObject("id","password");</pre>
-When a new object is created, a new Lecture Object (included Eclass Site, and Cyber Campus) is created.
-if it has an ID that has already been logged in, returns an already created object. 
-If the password is incorrect, null is returned.
+When a new object is created, a new Lecture Object (included Eclass Site, and Cyber Campus) is created.<br>
+if it has an ID that has already been logged in, returns an already created object. <br>
+If the password is incorrect, null is returned.<br>
 If a course has already been created, no New Lecture Object will be created. 
-<승화> 이 부분에 수강중인 과목을 어떤식으로 확인하고 추가하는지 설명 쓰기
 
 **You have to execute <code> Logout() </code> or <code> Dispose() </code> to delete the object.**
 
