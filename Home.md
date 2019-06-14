@@ -10,7 +10,7 @@ Gachon Village is another world as game.<br><br>
 
 If you want to know about game design, See [Issue #13](../issues/13)
 
-<img width="900" src="https://user-images.githubusercontent.com/44494200/47605761-a6c00200-da45-11e8-9b58-506720c7e2ec.jpg"></img>
+<img width="900" src="https://user-images.githubusercontent.com/17453822/59479672-cd2d9300-8e98-11e9-99bd-f99dae08215c.png"></img>
 
 <hr>
 
